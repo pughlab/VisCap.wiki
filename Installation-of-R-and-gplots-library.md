@@ -26,7 +26,6 @@ install.packages("cluster")
 Variable name:	RTERM
 Variable value:	C:\Program Files\R\R-2.15.1\bin\i386\Rterm.exe
 [insert screenshot here]
-
 NOTE: “Variable value” points to the location of Rterm.exe on your computer. You may need to modify this path to suit your R installation version and location. If you do not know the location of Rterm.exe, try exploring the C:\Program Files\ folder or using the search functionality in the Windows Start Menu (Start>Search>For Files or Folders).
 
 10.	You are now ready to run VisCap on your local computer.
