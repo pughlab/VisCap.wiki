@@ -5,10 +5,10 @@ http://cran.r-project.org/bin/windows/base/old/2.15.1/R-2.15.1-win.exe
 
 2.	Once installed, run R using the shortcut created on the Windows Desktop or Start Menu.
 
-3.	To install required libraries, run the following commands: (copy and paste)
-install.packages("gplots")
-install.packages("zoo")
-install.packages("cluster")
+3.	To install required libraries, run the following commands (copy and paste):
+    install.packages("gplots")  
+    install.packages("zoo")  
+    install.packages("cluster")  
 
 4.	This will launch a series of commands to download and install “gplots “, “zoo”, “cluster” and supporting files. 
 
