@@ -11,11 +11,6 @@ install.packages("zoo")
 install.packages("cluster")
 
 4.	This will launch a series of commands to download and install “gplots “, “zoo”, “cluster” and supporting files. 
-If you get the error:  
---- Please select a CRAN mirror for use in this session ---
-Select USA (PA 1), USA (PA2), or USA (MD)
-
-CRAN is a network of ftp and web servers around the world that store identical, up-to-date, versions of code and documentation for R. Please use the CRAN mirror nearest to you to minimize network load. 
 
 5.	Exit R.
 
