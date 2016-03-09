@@ -1,6 +1,6 @@
 # Instructions to install R and dependent libraries used by VisCap
 
-1. Download and install R-2.15.1 from the R Project for Statistical Computing website. Direct link:
+1. Download and install R-2.15.1 from the R Project for Statistical Computing website. Direct link for PC users:
 http://cran.r-project.org/bin/windows/base/old/2.15.1/R-2.15.1-win.exe
 
 2.	Once installed, run R using the shortcut created on the Windows Desktop or Start Menu.
