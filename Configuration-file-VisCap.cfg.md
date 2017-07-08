@@ -1,7 +1,7 @@
 The config file contains the arguments that are need to run VisCap:
 
->interval_list_dir           <- "/mnt/work1/users/pughlab/projects/EPIC/bed"
->#explorer_file               <- "C:\\Windows\\explorer.exe"
+> interval_list_dir           <- "/mnt/work1/users/pughlab/projects/EPIC/bed"
+> #explorer_file               <- "C:\\Windows\\explorer.exe"
 >cov_file_pattern            <- "sample_interval_summary$"
 >cov_field                   <- "_total_cvg"
 >interval_file_pattern       <- "Xgen_aml_targets_sorted_5bpextended_merged.bed$"
