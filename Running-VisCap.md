@@ -7,7 +7,7 @@ output = path to directory where you want to output the results
 VisCap.cfg = Configuration file that you need to modify before running VisCap
 Example:
 
-> Rscript /users/pughlab/bin/VisCap-master/VisCap.R  /users/pughlab/DepthOfCoverage/output /users/pughlab/VisCap/output 
+> Rscript /users/pughlab/bin/VisCap-master/VisCap.R \\  /users/pughlab/DepthOfCoverage/output \\ /users/pughlab/VisCap/output \\
  /users/pughlab/VisCap/VisCap.cfg
 
 
