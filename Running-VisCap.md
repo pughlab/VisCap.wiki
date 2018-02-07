@@ -2,9 +2,9 @@ For linux users:
 1. Execute VisCap from the command-line using the Rscript program as following:
 > Rscript  VisCap.R   arg1=lane_dir  arg2=output arg3=VisCap.cfg
 
-lane_dir = path to directory where the DepthOfCoverage files are sitting
-output = path to directory where you want to output the results
-VisCap.cfg = Configuration file that you need to modify before running VisCap
+> lane_dir = path to directory where the DepthOfCoverage files are sitting
+> output = path to directory where you want to output the results
+> VisCap.cfg = Configuration file that you need to modify before running VisCap
 Example:
 
 > Rscript /users/pughlab/bin/VisCap-master/VisCap.R \\  /users/pughlab/DepthOfCoverage/output \\ /users/pughlab/VisCap/output \\
