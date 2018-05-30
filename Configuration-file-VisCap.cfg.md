@@ -1,6 +1,6 @@
 The config file contains the arguments that are need to run VisCap:
 
-> interval_list_dir           <- "/mnt/work1/users/pughlab/projects/EPIC/bed"
+> interval_list_dir           <- "/mnt/work1/users/pughlab/projects/EPIC/intervals"
 
 > #explorer_file               <- "C:\\Windows\\explorer.exe"
 
@@ -31,7 +31,7 @@ The cov field is the field that is read from DepthOfCoverage files.
 And finally you need to put the name of the interval file or bed file in the 'interval_file_pattern". 
 
 Example:
->interval_list_dir           <- "/users/pughlab/projects/VisCap/bed"
+>interval_list_dir           <- "/users/pughlab/projects/VisCap/intervals"
 
 >#explorer_file               <- "C:\\Windows\\explorer.exe"
 
